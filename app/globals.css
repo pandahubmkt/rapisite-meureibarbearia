@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #D4AF37;
+  --gold-dark: #B8922A;
+}
+
+body {
+  @apply bg-black text-white font-sans;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.bg-gold {
+  background-color: var(--gold);
+}
+
+.border-gold {
+  border-color: var(--gold);
+}
+
+/* Vintage pattern background */
+.vintage-bg {
+  background-image: 
+    linear-gradient(45deg, rgba(212, 175, 55, 0.03) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(212, 175, 55, 0.03) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(212, 175, 55, 0.03) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(212, 175, 55, 0.03) 75%);
+  background-size: 20px 20px;
+}
+
+/* King crown icon styling */
+.crown-icon {
+  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.4));
+}
